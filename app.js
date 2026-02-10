@@ -2,7 +2,7 @@
 const CONFIG = {
   herName: "Maria Fernanda",               // <-- cámbialo
   yourName: "Juan David",             // <-- cámbialo
-  sinceDate: "2025-10-08",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
+  sinceDate: "2024-10-08",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
   valentineDateLabel: "14 de febrero",
 
   heroTypewriterLines: [
