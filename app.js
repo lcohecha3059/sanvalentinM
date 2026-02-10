@@ -2,7 +2,7 @@
 const CONFIG = {
   herName: "Maria Fernanda",               // <-- cámbialo
   yourName: "Juan David",             // <-- cámbialo
-  sinceDate: "2024-10-08",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
+  sinceDate: "2024-07-29",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
   valentineDateLabel: "14 de febrero",
 
   heroTypewriterLines: [
@@ -391,7 +391,7 @@ function animateConfetti(){
 
     // soft gradient by alternating
     const grad = ctx.createLinearGradient(p.x-10,p.y-10,p.x+10,p.y+10);
-    grad.addColorStop(0, "rgba(232, 77, 173, 0.95)");
+    grad.addColorStop(0, "rgba(122, 12, 240, 0.95)");
     grad.addColorStop(1, "rgba(243, 40, 40, 0.9)");
     ctx.fillStyle = grad;
 
