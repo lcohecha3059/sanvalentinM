@@ -1,8 +1,8 @@
 // ====== PERSONALIZA AQUÍ ======
 const CONFIG = {
-  herName: "Sahmara",               // <-- cámbialo
-  yourName: "Pocho",             // <-- cámbialo
-  sinceDate: "2025-08-17",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
+  herName: "Maria Fernanda",               // <-- cámbialo
+  yourName: "Juan David",             // <-- cámbialo
+  sinceDate: "2025-10-08",        // <-- fecha desde la que cuentan (YYYY-MM-DD)
   valentineDateLabel: "14 de febrero",
 
   heroTypewriterLines: [
@@ -391,8 +391,8 @@ function animateConfetti(){
 
     // soft gradient by alternating
     const grad = ctx.createLinearGradient(p.x-10,p.y-10,p.x+10,p.y+10);
-    grad.addColorStop(0, "rgba(255,77,125,0.95)");
-    grad.addColorStop(1, "rgba(167,139,250,0.9)");
+    grad.addColorStop(0, "rgba(232, 77, 173, 0.95)");
+    grad.addColorStop(1, "rgba(243, 40, 40, 0.9)");
     ctx.fillStyle = grad;
 
     if (p.kind === "heart") drawHeart(p.x, p.y, p.r*2.1, p.t);
